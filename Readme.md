@@ -1,0 +1,1 @@
+#This is my first code I mean project in my laptop that I build without using ai youtube I learnt everything from youtube after that I started building this project without using anything that's enough for today.k

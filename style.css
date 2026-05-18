@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    color: aliceblue;
+}
+
+form{
+    width: 600px;
+    display: inline;
+    width: auto;
+    margin: auto;
+    justify-content: space-between;
+}
+
+img{
+    width: 50px;
+    height: 50px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+#mainHouseOfCard{
+    justify-content: space-between;
+    display: flexbox;
+    border: 2px rgb(172, 143, 143) solid;
+    border-radius: 20px;
+    width: 300px;
+    height: 200px;
+    margin-top: 2%;
+    background-color: gray;
+    color: rgb(253, 253, 253);
+}
+
+#topOfCard{
+    border: 2px wheat solid;
+    margin-top: 1%;
+    margin-left: 3%;
+    justify-content: flex-start;
+    background-color: rgb(77, 50, 11);
+}
+
+#moreInfo{
+    margin-top: 5%;
+    margin-left: 3%;
+}
+
+#mainHouseOfCard{
+    justify-content: space-between;color: rgb(111, 111, 31);
+    border: 2px beige solid;
+}
+
+#username{
+    margin-top: 0%;
+    margin-left: 5%;
+}
+
+.newdiv{
+    border: 2px gray solid;
+    border-radius: 20px;
+    width: 300px auto;
+    height: 200px auto;
+    margin-top: 5%;
+    color: aliceblue;
+}
+
+#mainHouse{
+    justify-content: flex-start;
+    display: flexbox;
+    width: 95%;
+}
